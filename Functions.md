@@ -1,5 +1,7 @@
 # BadgeService3 functions
 
+
+
 ## Profile getting functions:
 
 ### `:LoadProfile(plr, profileData)`

@@ -5,7 +5,8 @@
 
 This function loads a profile into the module. If you need a profile again, you use the next two functions.
 
-### `:FindFirstProfile(plr)`
+`:FindFirstProfile(plr)`
+--
 
 This function allows you to do something similarly to how `:FindFirstChild()` would work. If a profile doesn't exist, it will return nil.
 

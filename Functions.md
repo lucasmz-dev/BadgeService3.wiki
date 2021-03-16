@@ -31,7 +31,7 @@ This returns you all badges inputted into the badges sub-module, should be used 
 ### `:AwardBadge(badgeId)`
 
 
-Awards a badge to a player with it's badgeId, if the badge wasn't already owned, [a notification like this should show up.](https://devforum.roblox.com/t/badgeservice3-documentation-notification-image-example/1112693) 
+Awards a badge to a player with it's badgeId, if the badge wasn't already owned, [a notification like this should show up.](https://devforum.roblox.com/t/badgeservice3-documentation-details/1112693/2?u=lucastutoriaissaimo) 
 
 ### `:RemoveBadge(badgeId)`
 

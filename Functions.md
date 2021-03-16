@@ -1,6 +1,3 @@
-# BadgeService3 functions
-
-
 
 ## Profile getting functions:
 

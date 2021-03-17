@@ -62,6 +62,10 @@ This returns an array with all owned badges' badgeIds.
 The function you give will fire whenever the badgeProfile updates. That can be on `:AwardBadge()`, `:RemoveBadge()`, etc.
 This is used to add support for modules like DS2, or ProfileService which require you to update data as it changes.
 
+### `:onBadgeAwarded(function(badgeId)`
+
+The function you give will whenever a badge that was never awarded before was awarded.
+
 ### `:Delete()`
 
 

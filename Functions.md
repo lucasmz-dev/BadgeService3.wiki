@@ -24,6 +24,14 @@ This waits until a profile exists, or until the player has left. In case the pla
 
 This returns you all badges inputted into the badges sub-module, should be used for listing badges.
 
+### :GetBadgeAmount()
+
+Will return you a number, of how many badges there are set-up.
+
+### :SetGlobalSettings(settingsTable)
+
+Will set the settings you requested to what they should be now.
+
 ---
 
 # Profile functions:

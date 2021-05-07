@@ -30,6 +30,7 @@ Well, you'll have to use :onUpdate(), I'm going to give you some examples. It's 
 
 
 ```
+local Players = game:GetService('Players');
 local profileService = require(game.ServerScriptService.ProfileService)
 local profileStore = profileService.GetProfileStore("PlayerData", {
     Cash = 0;
@@ -43,9 +44,8 @@ local function onPlayerAdded(plr)
     if profile then
         local badgeProfile = badgeService3:LoadProfile(plr, profile.Data.Badges)
         delay(5, function()
-            if badgeProfile.Data then
-                badgeProfile:AwardBadge("Welcome")
-            end
+            if plr.Parent ~= Players then return end;
+            badgeProfile:AwardBadge("Welcome")
         end)
         badgeProfile:onUpdate(function()
             profile.Data.Badges = badgeProfile.Data
@@ -54,6 +54,12 @@ local function onPlayerAdded(plr)
         plr:Kick()
     end
 end
+
+for _, plr in ipairs(Players:GetPlayers()) do
+    coroutine.wrap(onPlayerAdded)(plr);
+end
+
+Players.PlayerAdded:Connect(onPlayerAdded)
 ```
 
 ### How to set this up with DS2?
